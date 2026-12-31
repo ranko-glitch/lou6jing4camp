@@ -4,7 +4,7 @@ Lou6 Jing4 係一個露營清單（camping checklist）web app，幫你整理露
 
 ## 線上版本
 
-👉 https://ranko-glitch.github.io/Lou6Jing4Camp/
+👉 https://ranko-glitch.github.io/lou6jing4camp/
 
 ## 如何更新
 
