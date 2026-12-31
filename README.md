@@ -18,7 +18,6 @@ Lou6 Jing4 係一個露營清單（camping checklist）web app，幫你整理露
 - 推出 Play Store / App Store app 版本。
 - 建立露營 community，等用戶可以分享自己嘅露營 setup。
 - 現時嘅 web app 將會成為 community 嘅一部分。
-- 未來 app 嘅變現方式可能包括廣告及／或 Buy Me a Coffee 自願贊助。
 
 ## 授權聲明
 
