@@ -6,12 +6,13 @@ Lou6 Jing4 係一個露營清單（camping checklist）web app，幫你整理露
 
 👉 https://ranko-glitch.github.io/lou6jing4camp/
 
-## 如何更新
+## 如何使用／更新
 
-1. 準備好新版 `index.html`。
-2. 喺 GitHub 倉庫上傳（upload）新檔，取代現有 `index.html`。
-3. 提交（commit）到 `main` 分支。
-4. GitHub Pages 會自動部署，稍等片刻即可喺線上網址見到更新。
+- 打開上面嘅連結就可以直接使用，唔需要註冊或登入帳戶。
+- 你嘅清單資料會儲存在自己嘅裝置上。
+- 建議將連結加入主畫面（Add to Home Screen），之後好似 app 咁一按就開。
+- 當有新版本推出，你只需要重新打開或重新整理（refresh）連結，就可以用到更新，唔需要另外安裝。
+- 歡迎將連結分享俾朋友作個人使用。
 
 ## 未來計劃（Roadmap）
 
